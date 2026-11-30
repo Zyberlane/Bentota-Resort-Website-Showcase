@@ -6,6 +6,8 @@
 
 A digital experience presented by Zyberlane.
 
+Inspired by Gireesh Kumar Reddy.
+
 [Live Experience](https://bentota-resort-website-zyberlane.vercel.app/) ·
 [Zyberlane](https://zyberlane.com)
 

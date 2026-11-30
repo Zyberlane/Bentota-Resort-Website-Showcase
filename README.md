@@ -15,7 +15,7 @@ A digital experience presented by Zyberlane.
 
 ![Bentota Resort Concept hero: an ocean-view room at Taj Bentota](./assets/cover.webp)
 
-> Independent website redesign concept by Dilux Lane. Not the official hotel website.
+> Independent website redesign concept by Zyberlane. Not the official hotel website.
 
 ## Overview
 
@@ -66,7 +66,7 @@ The source code maintained for this implementation is hosted in a private reposi
 
 ## Credits & Attribution
 
-Bentota Resort Concept is an authorized portfolio adaptation by Dilux Lane, based on the original **Hidden Stories** implementation by **Gireesh Kumar Reddy**.
+Bentota Resort Concept is an authorized portfolio adaptation by Zyberlane, based on the original **Hidden Stories** implementation by **Gireesh Kumar Reddy**.
 
 - Original repository: <https://github.com/gireeshkumarreddy/hidden>
 - Pinned source commit: `baf9df48bfe40f140c12ad199e90b1efc8076bb5`

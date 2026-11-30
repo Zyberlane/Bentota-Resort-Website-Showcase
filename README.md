@@ -6,7 +6,7 @@
 
 A digital experience presented by Zyberlane.
 
-[Live Experience](https://bentota-resort-concept-zyberlane.vercel.app/) ·
+[Live Experience](https://bentota-resort-website-zyberlane.vercel.app/) ·
 [Zyberlane](https://zyberlane.com)
 
 </div>
@@ -56,7 +56,7 @@ Vanilla HTML, CSS and JavaScript with a custom animation engine. No build step. 
 
 ## Live Experience
 
-[Visit Website](https://bentota-resort-concept-zyberlane.vercel.app/)
+[Visit Website](https://bentota-resort-website-zyberlane.vercel.app/)
 
 ## Source Code
 
